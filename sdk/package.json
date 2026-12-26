@@ -1,0 +1,21 @@
+
+{
+    "name": "easydb391bydebesh",
+    "version": "0.1.0",
+    "description": "A JavaScript SDK for the EasyDB database service",
+    "main": "src/index.js",
+    "type": "module",
+    "files": [
+        "src"
+    ],
+    "scripts": {
+        "test": "node --test"
+    },
+    "keywords": [
+        "easydb",
+        "database",
+        "sdk",
+        "javascript"
+    ],
+    "author": "Debesh Halder"
+}

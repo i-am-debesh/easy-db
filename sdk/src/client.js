@@ -1,7 +1,7 @@
 
 class EasyDBClient {
 
-    constructor(apiKey, baseURL = "http://localhost:5000/api") {
+    constructor(apiKey, baseURL = "https://easydb-api.onrender.com/api") {
 
         if (
             typeof apiKey !== "string" ||

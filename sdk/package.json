@@ -1,21 +1,32 @@
-
 {
-    "name": "easydb391bydebesh",
-    "version": "0.1.0",
-    "description": "A JavaScript SDK for the EasyDB database service",
-    "main": "src/index.js",
-    "type": "module",
-    "files": [
-        "src"
-    ],
-    "scripts": {
-        "test": "node --test"
-    },
-    "keywords": [
-        "easydb",
-        "database",
-        "sdk",
-        "javascript"
-    ],
-    "author": "Debesh Halder"
+  "name": "easydb391bydebesh",
+  "version": "0.1.0",
+  "description": "A JavaScript SDK for the EasyDB database service",
+  "main": "src/index.js",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.js"
+  },
+  "files": ["src"],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "keywords": [
+    "easydb",
+    "database",
+    "sdk",
+    "javascript"
+  ],
+  "author": "Debesh Halder",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/i-am-debesh/easy-db.git"
+  },
+  "bugs": {
+    "url": "https://github.com/i-am-debesh/easy-db/issues"
+  },
+  "homepage": "https://github.com/i-am-debesh/easy-db#readme"
 }

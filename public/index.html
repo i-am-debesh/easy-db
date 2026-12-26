@@ -1,0 +1,125 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EasyDB | Developer Registration</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="container">
+
+        <!-- Navbar -->
+        <header class="navbar">
+            <div class="brand">
+                <span class="logo">E</span>
+                <span>EasyDB</span>
+            </div>
+
+            <a href="https://www.npmjs.com/package/easydb391bydebesh"
+               target="_blank">
+                JavaScript SDK ↗
+            </a>
+        </header>
+
+        <!-- Hero Section -->
+        <section class="hero">
+            <span class="eyebrow">DEVELOPER ACCESS</span>
+
+            <h1>Your database.<br>Ready in seconds.</h1>
+
+            <p>
+                Create an EasyDB organization and receive an API key
+                to start using the JavaScript SDK.
+            </p>
+        </section>
+
+        <!-- Registration Form -->
+        <section class="registration-card">
+
+            <h2>Create your organization</h2>
+
+            <p class="subtitle">
+                Get started with EasyDB in just a few seconds.
+            </p>
+
+            <form id="register-form">
+
+                <label for="org-name">Organization name</label>
+
+                <input
+                    type="text"
+                    id="org-name"
+                    name="name"
+                    placeholder="e.g. MyApplication"
+                    minlength="2"
+                    maxlength="80"
+                    required
+                >
+
+                <button type="submit" id="submit-btn">
+                    Create organization
+                </button>
+
+            </form>
+
+            <!-- Status Message -->
+            <div id="status" class="status"></div>
+
+            <!-- API Key Result -->
+            <div id="keybox" class="keybox">
+
+                <h3>Your API key is ready!</h3>
+
+                <p>
+                    Copy and save this key securely.
+                    It may not be displayed again.
+                </p>
+
+                <div id="api-key" class="api-key"></div>
+
+                <button id="copy-btn" class="copy-btn">
+                    Copy API Key
+                </button>
+
+                <p class="warning">
+                    Never share your API key publicly or commit it to GitHub.
+                </p>
+
+            </div>
+
+        </section>
+
+        <!-- Steps -->
+        <section class="steps">
+
+            <div class="step">
+                <h3>01 · Install</h3>
+                <p>Install the EasyDB npm package.</p>
+            </div>
+
+            <div class="step">
+                <h3>02 · Connect</h3>
+                <p>Initialize EasyDB using your API key.</p>
+            </div>
+
+            <div class="step">
+                <h3>03 · Build</h3>
+                <p>Create KeyObjects and manage documents.</p>
+            </div>
+
+        </section>
+
+        <footer>
+            EasyDB · Simple database access for JavaScript developers
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

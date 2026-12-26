@@ -1,0 +1,288 @@
+
+:root {
+    --primary: #315efb;
+    --primary-dark: #244bd0;
+    --background: #f7f9fc;
+    --text: #172033;
+    --muted: #667085;
+    --border: #e5e9f0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Inter, Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    min-height: 100vh;
+    line-height: 1.55;
+}
+
+.container {
+    max-width: 1080px;
+    margin: auto;
+    padding: 28px 24px 60px;
+}
+
+/* Navbar */
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    font-size: 20px;
+    font-weight: 750;
+}
+
+.logo {
+    width: 36px;
+    height: 36px;
+    background: var(--text);
+    color: white;
+    display: grid;
+    place-items: center;
+    border-radius: 11px;
+}
+
+.navbar a {
+    color: #475467;
+    text-decoration: none;
+    font-size: 13px;
+}
+
+/* Hero */
+
+.hero {
+    text-align: center;
+    max-width: 700px;
+    margin: 76px auto 34px;
+}
+
+.eyebrow {
+    color: var(--primary);
+    font-size: 12px;
+    font-weight: 750;
+    letter-spacing: 1.3px;
+}
+
+.hero h1 {
+    font-size: clamp(34px, 5vw, 52px);
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin: 13px 0;
+}
+
+.hero p {
+    color: var(--muted);
+    font-size: 17px;
+    max-width: 570px;
+    margin: auto;
+}
+
+/* Registration Card */
+
+.registration-card {
+    max-width: 520px;
+    margin: auto;
+    padding: 30px;
+    background: white;
+    border: 1px solid var(--border);
+    border-radius: 18px;
+    box-shadow: 0 12px 40px rgba(16, 24, 40, 0.055);
+}
+
+.registration-card h2 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 24px;
+}
+
+label {
+    display: block;
+    font-size: 13px;
+    font-weight: 650;
+    margin-bottom: 7px;
+}
+
+input {
+    width: 100%;
+    padding: 12px 13px;
+    border: 1px solid #d0d5dd;
+    border-radius: 9px;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: var(--primary);
+    box-shadow: 0 0 0 3px rgba(49, 94, 251, 0.12);
+}
+
+button {
+    border: none;
+    border-radius: 9px;
+    padding: 12px 16px;
+    font-size: 14px;
+    font-weight: 650;
+    cursor: pointer;
+}
+
+#submit-btn {
+    width: 100%;
+    margin-top: 17px;
+    background: var(--primary);
+    color: white;
+}
+
+#submit-btn:hover {
+    background: var(--primary-dark);
+}
+
+button:disabled {
+    opacity: 0.6;
+    cursor: wait;
+}
+
+/* Status Messages */
+
+.status {
+    display: none;
+    margin-top: 18px;
+    padding: 13px;
+    border-radius: 10px;
+    font-size: 13px;
+    overflow-wrap: anywhere;
+}
+
+.status.success {
+    display: block;
+    color: #05603a;
+    background: #ecfdf3;
+    border: 1px solid #abefc6;
+}
+
+.status.error {
+    display: block;
+    color: #912018;
+    background: #fef3f2;
+    border: 1px solid #fecdca;
+}
+
+/* API Key */
+
+.keybox {
+    display: none;
+    margin-top: 18px;
+    padding: 16px;
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    background: #fbfcfe;
+}
+
+.keybox h3 {
+    font-size: 15px;
+    margin-bottom: 5px;
+}
+
+.keybox p {
+    font-size: 12px;
+    color: var(--muted);
+    margin-bottom: 12px;
+}
+
+.api-key {
+    padding: 11px;
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    background: white;
+    font-family: monospace;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+}
+
+.copy-btn {
+    margin-top: 10px;
+    color: #253b80;
+    background: #edf2ff;
+}
+
+.keybox .warning {
+    margin-top: 12px;
+    color: #93370d;
+}
+
+/* Steps */
+
+.steps {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    max-width: 850px;
+    margin: 34px auto 0;
+}
+
+.step {
+    padding: 17px;
+    border: 1px solid var(--border);
+    border-radius: 13px;
+    background: white;
+}
+
+.step h3 {
+    font-size: 13px;
+    margin-bottom: 4px;
+}
+
+.step p {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+/* Footer */
+
+footer {
+    margin-top: 52px;
+    text-align: center;
+    color: #98a2b3;
+    font-size: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 620px) {
+
+    .container {
+        padding: 20px 16px 44px;
+    }
+
+    .hero {
+        margin: 55px auto 27px;
+    }
+
+    .registration-card {
+        padding: 22px;
+    }
+
+    .steps {
+        grid-template-columns: 1fr;
+    }
+
+    .navbar a {
+        display: none;
+    }
+}

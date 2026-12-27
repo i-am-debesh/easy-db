@@ -4,7 +4,7 @@ import "dotenv/config";
 import express from "express";
 import path from "path";
 import { fileURLToPath } from "url";
-
+import cors from "cors";
 import connectDB from "./config/db.js";
 import organizationRoutes from "./routes/organizationRoutes.js";
 import keyObjectRoutes from "./routes/keyObjectRoutes.js";
@@ -18,6 +18,14 @@ const app = express();
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const publicPath = path.join(__dirname, "../public");
+
+// CORS configuration
+app.use(cors({
+    origin: "*",
+    methods: ["GET", "POST", "PATCH", "DELETE", "OPTIONS"],
+    allowedHeaders: ["Content-Type", "x-api-key"],
+    maxAge: 86400
+}));
 
 // Security and middleware
 app.use(helmet());
